@@ -1,6 +1,7 @@
 # Tech Articles
 
 [Using MobX with React Hooks](https://dev.to/ryands17/using-mobx-with-react-hooks-52h5)
+[State with Hooks](https://blog.usejournal.com/react-hooks-the-rebirth-of-state-management-and-beyond-7d84f6026d87)
 
 # Subject Matter Articles
 
