@@ -11,8 +11,9 @@
 
 [7 Period™️ Tracking Apps That’ll Never Make You Wonder If Your Period’s Starting or If It’s Just Discharge](https://www.cosmopolitan.com/sex-love/a18210028/best-period-tracker-fertility-app/)
 
-[Welcome to the Rebranding of Your Period™️](https://www.cosmopolitan.com/health-fitness/a27472249/your-period/)
-* "The blood economy"
+[Welcome to the Rebranding of Your Period™️](https://www.cosmopolitan.com/health-fitness/a27472249/your-period/) - "The blood economy"
+
+[Period-Tracking Apps Say You May Have a Disorder. What if They’re Wrong?](https://www.nytimes.com/2019/10/27/technology/personaltech/health-apps-hormonal-disorder-pcos.html?smid=nytcore-ios-share)
 
 # Other tracker Apps
 [Cycles – Period & PMS Tracker](https://apps.apple.com/us/app/cycles-period-tracker/id577187307)
