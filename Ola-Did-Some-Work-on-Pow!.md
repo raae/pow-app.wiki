@@ -9,5 +9,7 @@ added the prop
 git push origin angels-page-#36
 
 success and cancel
-http://localhost:8000/success/
-http://localhost:8000/cancel/
+`http://localhost:8000/success/`
+`http://localhost:8000/cancel/`
+
+`//   console.log(window.Stripe)`
