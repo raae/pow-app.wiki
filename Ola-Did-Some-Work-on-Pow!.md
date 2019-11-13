@@ -32,3 +32,9 @@ for example:
 
 ![1_year_of_POW-map-43](https://user-images.githubusercontent.com/7642493/68749734-03656f00-05ff-11ea-8b12-31e1a73ff959.jpg)
 
+
+
+
+You do not need skuProp on AngelCard, they are not used.
+
+![1_year_of_POW-skuProp-44](https://user-images.githubusercontent.com/7642493/68751025-2b55d200-0601-11ea-97b3-10778b79839e.jpg)
