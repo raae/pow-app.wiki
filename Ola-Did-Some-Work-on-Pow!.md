@@ -13,3 +13,4 @@ success and cancel
 `http://localhost:8000/cancel/`
 
 `//   console.log(window.Stripe)`
+
