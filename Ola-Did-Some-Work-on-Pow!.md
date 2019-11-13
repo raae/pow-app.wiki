@@ -38,3 +38,12 @@ for example:
 You do not need skuProp on AngelCard, they are not used.
 
 ![1_year_of_POW-skuProp-44](https://user-images.githubusercontent.com/7642493/68751025-2b55d200-0601-11ea-97b3-10778b79839e.jpg)
+
+
+
+Material buttons do not except `buttonTextPropProp` as a `prop`. So I removed it as it is no good to have unused code. 😺
+
+Its also good to never name a `prop`, something with "prop". 💀
+
+
+![1_year_of_POW-Material_buttons_do_not_except_buttonTextPropProp-45](https://user-images.githubusercontent.com/7642493/68751395-cbabf680-0601-11ea-8594-c858f84bdd82.jpg)
