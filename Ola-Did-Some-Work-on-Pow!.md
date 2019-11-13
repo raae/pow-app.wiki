@@ -47,3 +47,7 @@ Its also good to never name a `prop`, something with "prop". 💀
 
 
 ![1_year_of_POW-Material_buttons_do_not_except_buttonTextPropProp-45](https://user-images.githubusercontent.com/7642493/68751395-cbabf680-0601-11ea-8594-c858f84bdd82.jpg)
+
+`{" "}` adds a space character (👽) and is not needed. 
+`{" "}`
+
