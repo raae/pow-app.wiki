@@ -21,5 +21,5 @@ Or if [ you like programming in React you can use Stripe Checkout together with 
 
 
 
-Unexpectedly you will get another tiny tale from Lilly Labs, written by:
+All the best and don't be surprised if you suddenly get another tiny tale from Lilly Labs, written by:
 Ola Vea | Apprentice at Lilly Labs: a teeny-tiny IT-consultancy | 997 85 291
